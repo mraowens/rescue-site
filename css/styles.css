@@ -1,3 +1,28 @@
+/*
+Student Name: Antawyone Owens
+File Name: styles.css
+Date: 04/28/2026
+*/
+
+/* CSS Reset */
+body, header, nav, main, footer, img, h1, h3, ul, section, article, aside, figure, figcaption, video {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+/* Style rules for body and images */
+body {
+    background-color: #f6eee4;
+    font-family: Verdana, Arial, sans-serif;
+}
+
+img,
+video {
+    max-width: 100%;
+    display: block;
+}
+
 /* Style rules for skip navigation link */
 .skip {
     position: absolute;
@@ -15,29 +40,7 @@
     z-index: 1;
 }
 
-/* Base style rules */
-body {
-    font-family: Arial, Helvetica, sans-serif;
-}
-
-img,
-video {
-    max-width: 100%;
-    display: block;
-}
-
-/* Mobile style rules */
-.mobile,
-.mobile-tablet {
-    display: block;
-}
-
-.tab-desk,
-.desktop,
-#nav-links {
-    display: none;
-}
-
+/* Mobile Viewport: Style rules for navigation area */
 .mobile-nav a {
     color: #fff;
     text-align: center;
@@ -45,6 +48,7 @@ video {
     text-decoration: none;
     padding: 3%;
     display: block;
+    background-color: #2a1f14;
 }
 
 .mobile-nav a.nav-icon {
@@ -59,13 +63,156 @@ video {
 .nav-icon div {
     height: 40px;
     width: 40px;
+    color: #f6eee4;
+}
+
+.mobile,
+.mobile-tablet {
+    display: block;
+}
+
+.tab-desk,
+.desktop,
+#nav-links {
+    display: none;
+}
+
+/* Style rules for header area */
+header {
+    text-align: center;
+    padding: 2%;
     color: #2a1f14;
 }
 
+header h1 {
+    font-size: 2.5em;
+}
+
+header h3 {
+    font-size: 1.25em;
+    padding-top: 0.5%;
+}
+
+/* Style rules for main content */
+main {
+    padding: 2%;
+    background-color: #fff;
+    overflow: auto;
+}
+
+main p {
+    font-size: 1.15em;
+    line-height: 1.5;
+}
+
+main h2 {
+    color: #2a1f14;
+    font-size: 1.75em;
+}
+
+#latest img {
+    margin: 2% auto;
+}
+
+.action {
+    font-size: 1.35em;
+    color: #78593a;
+    font-weight: bold;
+}
+
+.round {
+    border-radius: 6px;
+}
+
+.tel-link {
+    background-color: #2a1f14;
+    padding: 2%;
+    width: 80%;
+    margin: 0 auto;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.tel-link a {
+    color: #f6eee4;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#contact {
+    text-align: center;
+}
+
+#contact a {
+    color: #78593a;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Style rules for gallery area */
+.grid {
+    display: grid;
+    grid-template-columns: auto;
+    gap: 10px;
+}
+
+aside {
+    text-align: center;
+    font-size: 1.5em;
+    font-weight: bold;
+    text-shadow: 4px 4px 10px #c5a687;
+}
+
+figure {
+    border: 4px solid #2a1f14;
+    box-shadow: 6px 6px 10px #c5a687;
+    max-width: 400px;
+    margin: 2% auto;
+}
+
+figcaption {
+    padding: 2%;
+    border-top: 4px solid #2a1f14;
+    text-align: center;
+    font-weight: bold;
+    background-color: #f6eee4;
+}
+
+/* Style rules for table */
+table {
+    border: 1px solid #2a1f14;
+    border-collapse: collapse;
+    margin: 0 auto;
+    width: 100%;
+}
+
+caption {
+    font-size: 1.5em;
+    font-weight: bold;
+    padding: 1%;
+}
+
+th,
+td {
+    border: 1px solid #2a1f14;
+    padding: 1%;
+}
+
+th {
+    background-color: #2a1f14;
+    color: #fff;
+}
+
+/* Style rules for form elements */
 fieldset,
 input,
 textarea {
     margin-bottom: 2%;
+}
+
+fieldset legend {
+    font-weight: bold;
+    font-size: 1.25em;
 }
 
 label {
@@ -73,14 +220,17 @@ label {
     padding-top: 2%;
 }
 
-#submit {
-    margin: auto;
+form #submit {
+    margin: 0 auto;
     display: block;
     padding: 2%;
-    background: #78593a;
+    background-color: #78593a;
     color: #f6eee4;
+    font-size: 1em;
+    border-radius: 10px;
 }
 
+/* Style rules for FAQ area */
 #questions p {
     cursor: pointer;
 }
@@ -96,37 +246,70 @@ label {
     display: none;
 }
 
+/* Style rules for footer content */
+footer {
+    text-align: center;
+    font-size: 0.85em;
+    background-color: #2a1f14;
+    color: #f6eee4;
+    padding: 2%;
+    clear: both;
+}
+
+footer a {
+    color: #f6eee4;
+    text-decoration: none;
+}
+
 .social img {
     display: inline-block;
     padding: 4%;
 }
 
-/* Desktop/tablet display rules */
-@media screen and (min-width: 1015px) {
-    .mobile-tablet {
+/* Media Query for Tablet Viewport */
+@media screen and (min-width: 620px), print {
+    .mobile,
+    .mobile-nav {
         display: none;
     }
 
-    .desktop,
     .tab-desk {
         display: block;
     }
 
-    table {
-        border: 1px solid #2a1f14;
-        border-collapse: collapse;
-        margin: auto;
-    }
-
-    th,
-    td {
-        border: 1px solid #2a1f14;
+    nav.tab-desk {
+        display: block;
+        background-color: #2a1f14;
+        text-align: center;
         padding: 1%;
     }
 
-    th {
-        background: #2a1f14;
-        color: #fff;
+    nav.tab-desk p {
+        text-align: center;
+        padding: 0;
+        margin: 0;
+        color: #f6eee4;
+    }
+
+    nav.tab-desk p a {
+        display: inline-block;
+        color: #f6eee4;
+        padding: 0.5em 1.5em;
+        text-decoration: none;
+        font-size: 1.15em;
+    }
+
+    .grid {
+        grid-template-columns: auto auto;
+    }
+
+    aside {
+        grid-column: 1 / span 2;
+    }
+
+    form {
+        width: 70%;
+        margin: 0 auto;
     }
 
     /* Tablet Viewport: Style rules for footer area */
@@ -142,5 +325,78 @@ label {
     .social {
         float: right;
         width: 25%;
+    }
+
+    .social img {
+        padding: 2%;
+    }
+}
+
+/* Media Query for Desktop Viewport */
+@media screen and (min-width: 1015px), print {
+    .mobile-tablet {
+        display: none;
+    }
+
+    .desktop {
+        display: block;
+    }
+
+    header {
+        padding: 1%;
+    }
+
+    nav.tab-desk p a {
+        padding: 0.5em 2em;
+    }
+
+    nav.tab-desk p a:hover {
+        color: #2a1f14;
+        background-color: #f6eee4;
+    }
+
+    main {
+        padding: 2% 5%;
+    }
+
+    .grid {
+        grid-template-columns: auto auto auto;
+    }
+
+    aside {
+        grid-column: 1 / span 3;
+        font-size: 2em;
+    }
+
+    table {
+        width: 80%;
+    }
+
+    form {
+        width: 50%;
+    }
+}
+
+/* Media Query for Large Desktop Viewports */
+@media screen and (min-width: 1921px) {
+    body {
+        background: linear-gradient(#f6eee4, #78593a);
+    }
+
+    #wrapper {
+        width: 1920px;
+        margin: 0 auto;
+    }
+
+    main {
+        background-color: #f6eee4;
+    }
+}
+
+/* Media Query for Print */
+@media print {
+    body {
+        background-color: #fff;
+        color: #000;
     }
 }
